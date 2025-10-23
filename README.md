@@ -27,3 +27,15 @@ STEP 4 (Deploy Docker Image)
 <img width="960" height="504" alt="Screenshot 2025-10-23 010437" src="https://github.com/user-attachments/assets/422c11bb-8354-42d9-8844-60f722b59ebd" />
 
 
+STEP 5 (Create & Deploy Container App)
+<img width="960" height="504" alt="Screenshot 2025-10-23 010934" src="https://github.com/user-attachments/assets/ffa8c47f-4491-48e1-ba4a-df9a720b29ab" />
+
+
+STEP 6 (Click Application URL)
+<img width="960" height="504" alt="Screenshot 2025-10-23 012647" src="https://github.com/user-attachments/assets/95efd299-963e-4252-b961-06c3cc778ec1" />
+
+
+STEP 7 (Open Application URL)
+https://portal.nicewater-a3c141b1.westus2.azurecontainerapps.io
+<img width="960" height="504" alt="Screenshot 2025-10-23 012947" src="https://github.com/user-attachments/assets/63892326-3001-4f4d-8ec3-4e9826af5a3e" />
+
